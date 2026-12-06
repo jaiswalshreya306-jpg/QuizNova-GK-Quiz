@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Challenge yourself with QuizNova, a dynamic General Knowledge quiz with random questions.">
+    <title>QuizNova | GK Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app-container">
+
+        <!-- HOME SCREEN -->
+        <section id="home-screen" class="screen active">
+            <nav class="navbar">
+                <div class="brand">🧠 QuizNova</div>
+                <div class="best-score">
+                    Best Score: <span id="best-score-home">0</span>/10
+                </div>
+            </nav>
+
+            <div class="hero">
+                <span class="eyebrow">YOUR KNOWLEDGE. YOUR CHALLENGE.</span>
+                <h1>Think Smart.<br><span>Play Better.</span></h1>
+                <p>
+                    Challenge your brain with exciting General Knowledge
+                    questions. Every attempt brings a new challenge!
+                </p>
+
+                <div class="feature-list">
+                    <div>📚 100 Question Bank</div>
+                    <div>🎯 10 Random Questions</div>
+                    <div>⏱️ 15 Seconds Per Question</div>
+                </div>
+
+                <button id="start-btn" class="primary-btn">
+                    Start Quiz <span>→</span>
+                </button>
+            </div>
+
+            <footer>Made for curious minds ✨</footer>
+        </section>
+
+        <!-- QUIZ SCREEN -->
+        <section id="quiz-screen" class="screen">
+
+            <header class="quiz-topbar">
+                <div class="brand">🧠 QuizNova</div>
+                <button id="quit-btn" class="quit-btn">Exit Quiz</button>
+            </header>
+
+            <div class="quiz-card">
+
+                <div class="quiz-meta">
+                    <span id="question-counter">QUESTION 1 OF 10</span>
+                    <div class="timer-box">
+                        ⏱ <span id="timer">15</span>s
+                    </div>
+                </div>
+
+                <div class="progress-track">
+                    <div id="progress-bar"></div>
+                </div>
+
+                <div class="question-category" id="question-category">
+                    GENERAL KNOWLEDGE
+                </div>
+
+                <h2 id="question-text">Question appears here</h2>
+
+                <div id="options-container"></div>
+
+                <div id="answer-feedback" aria-live="polite"></div>
+
+                <div class="quiz-footer">
+                    <span id="answered-count">0 answered</span>
+                    <button id="next-btn" class="primary-btn" disabled>
+                        Next Question →
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- RESULT SCREEN -->
+        <section id="result-screen" class="screen">
+
+            <div class="result-card">
+                <div class="result-icon">🏆</div>
+
+                <span class="eyebrow">QUIZ COMPLETED</span>
+                <h1>Your Results</h1>
+
+                <div class="score-circle">
+                    <span id="final-score">0</span>
+                    <small>/ 10</small>
+                </div>
+
+                <h2 id="result-title">Great Effort!</h2>
+                <p id="result-description">
+                    Your performance summary will appear here.
+                </p>
+
+                <div class="result-stats">
+                    <div>
+                        <strong id="correct-count">0</strong>
+                        <span>Correct</span>
+                    </div>
+                    <div>
+                        <strong id="wrong-count">0</strong>
+                        <span>Wrong</span>
+                    </div>
+                    <div>
+                        <strong id="percentage">0%</strong>
+                        <span>Accuracy</span>
+                    </div>
+                </div>
+
+                <p class="best-result">
+                    Your Best Score: <strong id="best-score-result">0</strong>/10
+                </p>
+
+                <button id="restart-btn" class="primary-btn">
+                    Play Again ↻
+                </button>
+
+                <button id="home-btn" class="secondary-btn">
+                    Back to Home
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
